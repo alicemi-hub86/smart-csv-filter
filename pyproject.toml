@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-csv-filter"
+version = "0.2.8"
+description = "Lightweight Python CLI utility (05a179) for csv filter with clean stdout formatting."
+authors = [{ name = "alicemi-hub86" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
